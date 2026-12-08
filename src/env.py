@@ -1,4 +1,4 @@
-# Pega aquí todo el contenido completo de src/env.py
+
 """
 Gymnasium environment for 2D Quadrotor with Slung Load in Turbulent Wind.
 Supports domain randomization, deterministic seeding, and Matplotlib 2D rendering.
