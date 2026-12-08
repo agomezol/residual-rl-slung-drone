@@ -1,4 +1,3 @@
-# Pega aquí todo el contenido completo de src/physics.py
 """
 2D Quadrotor with Suspended Slung Load: Exact Lagrangian Dynamics,
 RK4 Integrator, Motor Saturation, Cable Tension & Stochastic Wind Model.
