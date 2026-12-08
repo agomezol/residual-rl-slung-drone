@@ -17,7 +17,7 @@ This project implements a **custom from-scratch Lagrangian physics simulator** a
 
 $$a_t = \operatorname{clip}\!\left(a_{\mathrm{LQR}}(s_t) + \beta \odot \pi_\theta(o_t),\; -1,\; 1\right)$$
 
-The analytical LQR provides immediate step-0 stability and safe exploration, while a Soft Actor-Critic (SAC) policy—initialized near zero—learns only the nonlinear residual correction required to reject turbulent gusts and compensate for model mismatch.
+The analytical LQR provides immediate step-0 stability and safe exploration, while a Soft Actor-Critic (SAC) policy (initialized near zero) learns only the nonlinear residual correction required to reject turbulent gusts and compensate for model mismatch.
 
 ---
 
