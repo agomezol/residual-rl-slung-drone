@@ -1,4 +1,3 @@
-# Pega aquí todo el contenido completo de tests/validate_physics.py
 """
 Week 1 Physical Validation Suite & Visual Smoke Test.
 Run from project root:
